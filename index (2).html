@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cock Fighting Website</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        nav {
+            background-color: #2b0000;
+            padding: 15px;
+            text-align: center;
+            
+        }
+
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        section {
+            padding: 40px;
+            max-width: 800px;
+            margin: auto;
+            display: none;
+            background: white;
+            margin-top: 20px;
+        }
+
+        h1 {
+            color: darkred;
+        }
+
+        button {
+            padding: 10px 15px;
+            background: darkred;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: red;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#" onclick="showPage('home')">Home</a>
+    <a href="#" onclick="showPage('about')">About</a>
+    <a href="#" onclick="showPage('contact')">Contact</a>
+</nav>
+<div class="icon">
+    <h2 class="logo">4J</h2>
+</div>
+
+<section id="home">
+    <h1>Welcome to Cock Fighting Handler</h1>
+    <p>
+        Cock fighting is a traditional activity practiced in some cultures,
+        involving trained roosters competing in organized matches.
+    </p>
+    <p>
+        My skills:Good in conditioning,Yamador,Itsador.
+    </p>
+    <button onclick="alert('Cock fighting is part of cultural history.')">
+        Learn More
+    </button>
+</section>
+
+<section id="about">
+    <h1>About Cock Fighting Handler</h1>
+    <p>
+        Cock fighting has a long history and is connected to breeding,
+        training, and cultural traditions.
+    </p>
+    <p>
+        Today, it is also discussed in relation to laws, ethics,
+        and animal welfare. <br><br> Handlers play a crucial role in the cockfighting industry, managing the gamecocks and ensuring their well-being before and during fights.
+        <br><br>The sport is not only a blood sport due to the physical trauma inflicted on the cocks but also a source of livelihood for breeders, gaffers, referees, and other support staff.</p>
+</section>
+
+<section id="contact">
+    <h1>Contact Us</h1>
+    <form onsubmit="return submitForm()">
+        <label>Name:</label>
+        <input type="text" required>
+
+        <label>Email:</label>
+        <input type="email" required>
+
+        <label>Message:</label>
+        <textarea rows="5" required></textarea>
+
+        <br><br>
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+<script>
+    function showPage(page) {
+        document.getElementById("home").style.display = "none";
+        document.getElementById("about").style.display = "none";
+        document.getElementById("contact").style.display = "none";
+
+        document.getElementById(page).style.display = "block";
+    }
+
+    function submitForm() {
+        alert("Thank you for contacting us!");
+        return false;
+    }
+
+    showPage("home");
+</script>
+
+</body>
+</html>
